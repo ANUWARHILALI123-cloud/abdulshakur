@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skuli ya Kisauni | Elimu na Bahari</title>
+    <style>
+        /* Msingi na Rangi za Bahari */
+        :root {
+            --deep-blue: #004466;
+            --ocean-blue: #0077be;
+            --sand-white: #f0f8ff;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+            /* Background ya Bahari inayobadilika rangi */
+            background: linear-gradient(180deg, #87CEEB 0%, #0077be 50%, #004466 100%);
+            background-size: 400% 400%;
+            animation: oceanFlow 15s ease infinite;
+            min-height: 100vh;
+        }
+
+        /* Animation ya kubadilika rangi ya bahari */
+        @keyframes oceanFlow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        header {
+            background-color: rgba(0, 68, 102, 0.8);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            border-bottom: 5px solid #f4a460; /* Rangi ya mchanga */
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        h2 { color: var(--deep-blue); border-bottom: 2px solid var(--ocean-blue); padding-bottom: 10px; }
+
+        .admin-section {
+            display: flex;
+            align-items: center;
+            background: #e1f5fe;
+            padding: 15px;
+            border-left: 5px solid var(--deep-blue);
+            margin-top: 20px;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: white;
+            font-size: 0.9rem;
+        }
+
+        .mission-vission {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        @media (max-width: 600px) {
+            .mission-vission { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>SKULI YA KISAUNI</h1>
+    <p><i>"Elimu ni Bahari, Haina Mwisho"</i></p>
+</header>
+
+<div class="container">
+    
+    <section>
+        <h2>Historia ya Skuli</h2>
+        <p>
+            Skuli ya Kisauni ilianzishwa ikiwa na lengo la kuwapa vijana wa eneo hili maarifa na ujuzi wa kimaisha. 
+            Ikiwa imepakana na pwani nzuri, skuli hii imekuwa kitovu cha elimu na malezi bora kwa vizazi vingi, 
+            ikijenga misingi imara ya kizalendo na kitaaluma.
+        </p>
+    </section>
+
+    <hr>
+
+    <div class="mission-vission">
+        <section>
+            <h2>Vision (Dira)</h2>
+            <p>Kuwa kituo bora cha mfano katika kutoa elimu jumuishi na bora inayozingatia mabadiliko ya teknolojia na maadili mema.</p>
+        </section>
+        <section>
+            <h2>Mission (Dhumuni)</h2>
+            <p>Kuandaa mazingira rafiki ya kujifunzia yanayomjenga mwanafunzi kiakili, kimwili, na kiroho ili kukabiliana na changamoto za dunia.</p>
+        </section>
+    </div>
+
+    <hr>
+
+    <section>
+        <h2>Uongozi wa Skuli</h2>
+        <div class="admin-section">
+            <div>
+                <strong>Mkuu wa Skuli (Admin):</strong> 
+                <p style="font-size: 1.2rem; margin: 5px 0;">2Pac Shakur</p>
+                <small><i>"Reality is wrong. Dreams are for real."</i></small>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+<div class="footer">
+    <p>&copy; 2026 Skuli ya Kisauni. Haki zote zimehifadhiwa.</p>
+</div>
+
+</body>
+</html>
